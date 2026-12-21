@@ -1,5 +1,7 @@
 # Terremotos España — Dashboard IGN
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=spain-earthquakes)
+
 **[Ir al Dashboard](https://rodrigo-j-goncalves.github.io/terremotos-dashboard/)** 
 
 ---
